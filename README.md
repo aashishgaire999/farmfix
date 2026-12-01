@@ -4,7 +4,6 @@
 Southwest Minnesota State University · Fall 2026
 
 **Team:** Ayush Gaire · Ashish Gaire · AJ Rayamajhi
-**Demo video:** `[PASTE ZOOM LINK]`
 
 ---
 
