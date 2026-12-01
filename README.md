@@ -7,6 +7,10 @@ Southwest Minnesota State University · Fall 2026
 
 ---
 
+## Why I built this
+
+Marshall is farm country. I started asking farmers what the hardest part of the job was, and keeping track of equipment repairs kept coming up. Ayush, AJ and I built FarmFix for our database course to log repairs and maintenance for each machine.
+
 ## 1. Project overview
 
 Farmers and mechanics rely on memory, notebooks and glovebox receipts to
